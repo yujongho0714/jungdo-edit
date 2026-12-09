@@ -14,8 +14,9 @@ jobs:
     timeout-minutes: 25
     steps:
       - name: 요청 확인
+        env: { JOB: "${{ inputs.job }}" }
         run: |
-          T=$(echo '${{ inputs.job }}' | python3 -c 'import json,sys;print(json.load(sys.stdin).get("token",""))')
+          T=$(python3 -c 'import json,os;print(json.loads(os.environ["JOB"]).get("token",""))')
           [ -n "$T" ] && echo "::add-mask::$T" || true
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
