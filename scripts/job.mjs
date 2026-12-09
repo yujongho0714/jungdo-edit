@@ -94,11 +94,12 @@ async function main() {
     } else if (c.url) await download(c.url, raw, false);
     else await download(storageUrl(c.path) + "?alt=media", raw, true);
     const info = probe(raw);
+    if (c.crop) { const [, , w, h] = String(c.crop).split(",").map(Number); info.w *= w; info.h *= h; }
     info.w >= info.h ? horizontal++ : vertical++;
     // 편집기용 사본: 30fps 고정 · 긴 변 1920 이하 · 회전 정리 · 일반 색(HDR → SDR)
     const px = `proxy/c${i}.mp4`;
     execFileSync("ffmpeg", ["-v", "error", "-y", "-i", raw,
-      "-vf", "scale='if(gt(iw,ih),min(1920,iw),-2)':'if(gt(iw,ih),-2,min(1920,ih))',fps=30,format=yuv420p",
+      "-vf", (c.crop ? (() => { const [x, y, w, h] = String(c.crop).split(",").map(Number); return `crop=trunc(iw*${w}/2)*2:trunc(ih*${h}/2)*2:trunc(iw*${x}):trunc(ih*${y}),`; })() : "") + "scale='if(gt(iw,ih),min(1920,iw),-2)':'if(gt(iw,ih),-2,min(1920,ih))',fps=30,format=yuv420p",
       "-c:v", "libx264", "-preset", "veryfast", "-crf", "20", "-c:a", "aac", "-ar", "48000", "-ac", "2", join(PUB, px)]);
     const dur = info.dur * 1000;
     const s = Math.max(0, c.s || 0), e = Math.min(dur, c.e > 0 ? c.e : dur);
