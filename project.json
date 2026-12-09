@@ -1,0 +1,48 @@
+{
+ "layout": "vertical",
+ "design": "cute",
+ "color": "yellow",
+ "color2": "coral",
+ "mode": "music",
+ "clips": [
+  {
+   "src": "proxy/c0.mp4",
+   "from": 0.5,
+   "to": 4,
+   "muted": true
+  },
+  {
+   "src": "proxy/c0.mp4",
+   "from": 6,
+   "to": 11,
+   "muted": true,
+   "transitionIn": "cut"
+  }
+ ],
+ "subtitles": [
+  {
+   "start": 0.15,
+   "end": 3.2,
+   "text": "김도아\n노란띠 승급심사",
+   "style": "title_01",
+   "use": "hook_title"
+  },
+  {
+   "start": 3.6,
+   "end": 5.8,
+   "text": "기합 최고!",
+   "style": "title_02",
+   "use": "point"
+  }
+ ],
+ "sfx": [],
+ "bgm": {
+  "src": "bgm/song.mp3",
+  "measuredLufs": -15.62,
+  "baseDb": -4,
+  "fadeIn": 0.6,
+  "fadeOut": 1.2
+ },
+ "title": null,
+ "autoSfx": true
+}
