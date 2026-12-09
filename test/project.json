@@ -1,0 +1,7 @@
+{ "layout": "vertical", "design": "cute", "color": "yellow", "color2": "coral", "mode": "music",
+  "clips": [{ "src": "proxy/test.mp4", "from": 0, "to": 6 }],
+  "subtitles": [
+    { "start": 0.2, "end": 3.0, "text": "김도아\n노란띠 승급심사", "style": "title_01", "use": "hook_title" },
+    { "start": 3.2, "end": 5.6, "text": "기합 최고!", "style": "title_02", "use": "point" }
+  ],
+  "sfx": [], "bgm": null, "title": null, "autoSfx": true }

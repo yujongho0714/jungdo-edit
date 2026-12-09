@@ -1,0 +1,62 @@
+{
+  "_설명": "자막 색 선택지. 키트를 처음 쓸 때 사용자에게 이 순서대로 묻는다(COLOR_SETUP.md). mode=match: 자막마다 대표색(가장 선명한 색)을 이 색과 똑같이 맞추고, 나머지 색은 대표색과의 밝기·채도 관계를 유지한다. 그래서 원래 디자인이 형광이든 파스텔이든 같은 선택지면 같은 색으로 보인다. mono: 회색조, tint_colors로 지정한 곳은 흰색으로.",
+  "question_ko": "자막 색은 어떤 톤으로 할까요?",
+  "options": [
+    {
+      "id": "coral",
+      "name_ko": "코랄",
+      "hex": "#FFA59A",
+      "mode": "match"
+    },
+    {
+      "id": "lavender",
+      "name_ko": "라벤더",
+      "hex": "#C9B8FF",
+      "mode": "match"
+    },
+    {
+      "id": "pink",
+      "name_ko": "핑크",
+      "hex": "#FFB3EC",
+      "mode": "match"
+    },
+    {
+      "id": "lime",
+      "name_ko": "라임",
+      "hex": "#E2F9BE",
+      "mode": "match",
+      "_메모": "10/21 오디씨가 보낸 라임 제목 이미지에서 뽑은 색"
+    },
+    {
+      "id": "mint",
+      "name_ko": "민트",
+      "hex": "#B8FFEE",
+      "mode": "match"
+    },
+    {
+      "id": "skyblue",
+      "name_ko": "스카이블루",
+      "hex": "#B5DCFF",
+      "mode": "match"
+    },
+    {
+      "id": "yellow",
+      "name_ko": "옐로",
+      "hex": "#FFF2A6",
+      "mode": "match"
+    },
+    {
+      "id": "mono",
+      "name_ko": "모노톤",
+      "hex": null,
+      "mode": "mono"
+    },
+    {
+      "id": "custom",
+      "name_ko": "기타 (원하는 컬러)",
+      "hex": null,
+      "mode": "match",
+      "ask_ko": "원하는 컬러 코드(#RRGGBB)나 색 이름을 알려 주세요. 브랜드 컬러도 좋아요."
+    }
+  ]
+}

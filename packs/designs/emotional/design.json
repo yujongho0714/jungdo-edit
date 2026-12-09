@@ -1,0 +1,135 @@
+{
+  "schema": "odssi-design/1",
+  "id": "emotional",
+  "name_ko": "감성적",
+  "desc_ko": "필름 느낌 색감, 빛 번지는 광선·손글씨 자막, 천천히 겹쳐 바뀌는 컷. 잔잔한 일상.",
+  "subtitles": {
+    "picks": {
+      "speech": [
+        "speech_13",
+        "speech_14",
+        "speech_06",
+        "speech_11",
+        "speech_12",
+        "speech_17"
+      ],
+      "hook_title": [
+        "mood_01",
+        "mood_03",
+        "mood_04",
+        "mood_02"
+      ],
+      "fixed_title": [
+        "mood_01",
+        "mood_03",
+        "mood_04",
+        "mood_02"
+      ],
+      "point": [
+        "mood_03",
+        "mood_01",
+        "mood_04",
+        "mood_02"
+      ],
+      "note": [
+        "bubble_03",
+        "bubble_01",
+        "bubble_06",
+        "bubble_02",
+        "bubble_04",
+        "bubble_05"
+      ]
+    },
+    "scale": {
+      "speech": 1.2,
+      "note": 1.2
+    },
+    "motions": {
+      "prefer": [
+        "fade",
+        "focus",
+        "slide_up",
+        "typewriter"
+      ],
+      "avoid": [
+        "stamp",
+        "shake",
+        "jelly",
+        "glitch",
+        "scatter",
+        "char_wave",
+        "bounce_pop"
+      ],
+      "note_ko": "튀는 모션·귀여운 효과음은 쓰지 않는다."
+    },
+    "fixed_title_note_ko": "정보성 레이아웃의 위 띠에 영상 내내 고정하는 제목. 띠 배경 위에서 잘 읽히는 것만(앞쪽이 기본)."
+  },
+  "look": {
+    "filter": "none",
+    "grain": 0,
+    "halation": 0,
+    "lift": null,
+    "note_ko": "11/03 오디씨: 필터 같은 색감 효과는 뺀다(원본 색 그대로). 예전 값: sepia 0.14·saturate 0.88·contrast 0.88·brightness 1.04, grain 0.07, halation 0.18, lift #22190F."
+  },
+  "talk": {
+    "cut": {
+      "silence_db": -38,
+      "min_silence_s": 0.22,
+      "keep_pad_s": 0.06,
+      "remove_retakes": true,
+      "remove_fillers": true,
+      "jump_cut": true
+    },
+    "broll": {
+      "cover_ratio": [
+        0.4,
+        0.6
+      ]
+    },
+    "transition": {
+      "main": "cut",
+      "broll_in": "dissolve",
+      "broll_out": "dissolve",
+      "frames": 10
+    },
+    "zoom": {
+      "type": "drift",
+      "from": 1.0,
+      "to": 1.03
+    }
+  },
+  "music": {
+    "clip_s": [
+      2.0,
+      4.0
+    ],
+    "transition": {
+      "main": "dissolve",
+      "frames": 12,
+      "note_ko": "디졸브(겹쳐 바뀜) 0.4초."
+    },
+    "zoom": {
+      "type": "drift",
+      "from": 1.0,
+      "to": 1.03,
+      "note_ko": "아주 느린 줌 1~3%."
+    },
+    "sfx_per_cut": null
+  },
+  "sfx": {
+    "max_per_10s": 1,
+    "tone_ko": "거의 없음. 페이지 넘김·종이 바스락·작은 종 정도."
+  },
+  "band": {
+    "type": "color",
+    "color": "#2A2622",
+    "dark_color": "#2A2622",
+    "fallback_color": "#2A2622",
+    "note_ko": "정보성 띠: 어두운 단색(먹색). 네온·흰 손글씨 광선 제목이 또렷하게 보이고 밤·필름 느낌이 산다(10/23 오디씨 결정). 10/23 종이 질감 배경을 버려서 어두운 종이 대신 같은 색의 단색으로."
+  },
+  "bgm": {
+    "mood_ko": "피아노·어쿠스틱 기타·보사노바, 잔잔한 로파이",
+    "baseDb": -6,
+    "duckDb": -10
+  }
+}

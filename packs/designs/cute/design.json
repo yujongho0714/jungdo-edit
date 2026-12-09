@@ -1,0 +1,210 @@
+{
+  "schema": "odssi-design/1",
+  "id": "cute",
+  "name_ko": "귀여운",
+  "desc_ko": "파스텔 스티커 자막, 통통 튀는 모션, 귀여운 효과음. 빠른 컷.",
+  "subtitles": {
+    "picks": {
+      "speech": [
+        "speech_02",
+        "speech_10",
+        "speech_01",
+        "speech_08",
+        "speech_07",
+        "speech_04"
+      ],
+      "hook_title": [
+        "title_01",
+        "title_02",
+        "title_03",
+        "title_05",
+        "title_06",
+        "title_04"
+      ],
+      "fixed_title": [
+        "title_05",
+        "title_01",
+        "title_06",
+        "title_04"
+      ],
+      "point": [
+        "title_02",
+        "title_01",
+        "title_06",
+        "title_05",
+        "title_03",
+        "title_04"
+      ],
+      "note": [
+        "bubble_05",
+        "bubble_04",
+        "bubble_06",
+        "bubble_02",
+        "bubble_01",
+        "bubble_03"
+      ]
+    },
+    "scale": {
+      "speech": 1.3,
+      "note": 1.2,
+      "point": 0.85
+    },
+    "motions": {
+      "prefer": [
+        "bounce_pop",
+        "stamp",
+        "jelly",
+        "drop",
+        "word_pop",
+        "char_wave",
+        "flash"
+      ],
+      "avoid": [
+        "focus",
+        "glitch"
+      ]
+    },
+    "fixed_title_note_ko": "정보성 레이아웃의 위 띠에 영상 내내 고정하는 제목. 띠 배경 위에서 잘 읽히는 것만(앞쪽이 기본)."
+  },
+  "look": {
+    "filter": "brightness(1.04) saturate(1.15) contrast(1.04)",
+    "grain": 0,
+    "halation": 0,
+    "lift": null,
+    "note_ko": "밝고 산뜻하게, 채도 약간. 컷마다 노출 통일."
+  },
+  "talk": {
+    "cut": {
+      "silence_db": -38,
+      "min_silence_s": 0.22,
+      "keep_pad_s": 0.06,
+      "remove_retakes": true,
+      "remove_fillers": true,
+      "jump_cut": true
+    },
+    "broll": {
+      "cover_ratio": [
+        0.4,
+        0.6
+      ]
+    },
+    "transition": {
+      "main": "cut",
+      "broll_in": "cut",
+      "broll_out": "cut",
+      "frames": 0
+    },
+    "zoom": {
+      "type": "pushin",
+      "from": 1.02,
+      "to": 1.06,
+      "note_ko": "얼굴 컷은 2~4초에 걸친 느린 푸시인만. 펀치인(갑자기 확대)은 쓰지 않는다."
+    }
+  },
+  "music": {
+    "clip_s": [
+      0.5,
+      1.0
+    ],
+    "pick_ko": "움직임이 있고 초점이 맞는 1초를 고른다. 흔들림·초점 나간 구간은 버린다.",
+    "transition": {
+      "main": "cut",
+      "accent": [
+        "flash",
+        "whoosh"
+      ],
+      "accent_every": 3,
+      "frames": 4,
+      "note_ko": "기본은 컷, 3~4컷마다 화이트 플래시나 휙 전환."
+    },
+    "zoom": {
+      "type": "pulse",
+      "from": 1.0,
+      "to": 1.06,
+      "frames": 5,
+      "note_ko": "컷 시작에 효과음과 함께 짧은 줌인(화면 전체 기준)."
+    },
+    "sfx_per_cut": {
+      "per_cut": [
+        "shutter",
+        "pop_cute",
+        "click_ui"
+      ],
+      "flash": "flash_sparkle",
+      "whoosh": "whoosh_short",
+      "end": "bell_small"
+    }
+  },
+  "sfx": {
+    "max_per_10s": 3,
+    "tone_ko": "뾱·버블 팝·반짝 같은 귀여운 소리를 포인트에. 정보 전달 큐는 UI 팝·딸깍."
+  },
+  "band": {
+    "type": "pattern",
+    "by_color": {
+      "coral": [
+        "heartdot_coral.png",
+        "star_coral.png",
+        "polka_coral.jpg",
+        "flower_coral.png",
+        "gingham_coral.jpg"
+      ],
+      "lavender": [
+        "heartdot_lavender.png",
+        "star_lavender.png",
+        "polka_lavender.jpg",
+        "flower_lavender.png",
+        "gingham_lavender.jpg"
+      ],
+      "pink": [
+        "heartdot_pink.png",
+        "star_pink.png",
+        "polka_pink.jpg",
+        "flower_pink.png",
+        "gingham_pink.jpg"
+      ],
+      "lime": [
+        "heartdot_lime.png",
+        "star_lime.png",
+        "polka_lime.jpg",
+        "flower_lime.png",
+        "gingham_lime.jpg"
+      ],
+      "mint": [
+        "heartdot_mint.png",
+        "star_mint.png",
+        "polka_mint.jpg",
+        "flower_mint.png",
+        "gingham_mint.jpg"
+      ],
+      "skyblue": [
+        "heartdot_skyblue.png",
+        "star_skyblue.png",
+        "polka_skyblue.jpg",
+        "flower_skyblue.png",
+        "gingham_skyblue.jpg"
+      ],
+      "yellow": [
+        "heartdot_yellow.png",
+        "star_yellow.png",
+        "polka_yellow.jpg",
+        "flower_yellow.png",
+        "gingham_yellow.jpg"
+      ],
+      "mono": [
+        "heartdot_mono.png",
+        "star_mono.png",
+        "polka_mono.jpg",
+        "flower_mono.png",
+        "gingham_mono.jpg"
+      ]
+    },
+    "fallback_color": "#FFF8EE",
+    "note_ko": "정보성 레이아웃 띠: 고른 서브 컬러(없으면 메인)와 같은 색 버전의 패턴 중 첫 번째가 기본. 10/23 배경을 무늬 21종 × 색 8가지로 다시 만들어서 색마다 같은 무늬 5개(하트·도트, 별, 폴카 도트, 꽃, 물결 깅엄). 다른 무늬도 `<무늬>_<색>` 이름으로 바로 쓸 수 있다(BACKGROUNDS.md)."
+  },
+  "bgm": {
+    "mood_ko": "밝은 시티팝·로파이·우쿨렐레, 말소리 아래로 낮게",
+    "baseDb": -8,
+    "duckDb": -13
+  }
+}

@@ -1,0 +1,1066 @@
+{
+  "_설명": "자막 템플릿 서체 목록. 팩에는 서체 파일을 넣지 않고 이 목록의 공식 주소만 준다. 사용자 쪽 install_fonts.mjs가 이 파일을 읽어 내려받고 sha256을 확인한다.",
+  "checked": "2026-10-21",
+  "fonts": {
+    "pretendard": {
+      "family": "Pretendard",
+      "page": "https://github.com/orioncactus/pretendard",
+      "license": {
+        "name": "SIL OFL 1.1",
+        "commercial_video": true,
+        "summary_ko": "상업 이용 가능(영상·광고·SNS). 서체 파일만 따로 파는 것은 금지.",
+        "url": "https://github.com/orioncactus/pretendard/blob/main/LICENSE",
+        "checked": "2026-10-21"
+      },
+      "status": "ok",
+      "files": [
+        {
+          "file": "Pretendard-Light.otf",
+          "weight": 300,
+          "sha256": "51418ee96ef96e9059db88d7da82f24fada1f4aca70d5157c878ea6b460dd343",
+          "size": 1599968,
+          "embedded_family": "Pretendard",
+          "url": "https://raw.githubusercontent.com/orioncactus/pretendard/v1.3.9/packages/pretendard/dist/public/static/Pretendard-Light.otf"
+        },
+        {
+          "file": "Pretendard-Regular.otf",
+          "weight": 400,
+          "sha256": "3ffbacde6ab8411f1d2db54bb9b1f0b3ee2a738932033722cf0388c06aed1c93",
+          "size": 1574352,
+          "embedded_family": "Pretendard",
+          "url": "https://raw.githubusercontent.com/orioncactus/pretendard/v1.3.9/packages/pretendard/dist/public/static/Pretendard-Regular.otf"
+        },
+        {
+          "file": "Pretendard-Medium.otf",
+          "weight": 500,
+          "sha256": "d39e50e4bb52b4993b6a4eeb821a171254745bd824446af01e1f616b89fface0",
+          "size": 1584068,
+          "embedded_family": "Pretendard",
+          "url": "https://raw.githubusercontent.com/orioncactus/pretendard/v1.3.9/packages/pretendard/dist/public/static/Pretendard-Medium.otf"
+        },
+        {
+          "file": "Pretendard-SemiBold.otf",
+          "weight": 600,
+          "sha256": "c89bc43027dc7cde5726e96223376f8eec09302b2fc1f8147fd5b57cfc376118",
+          "size": 1583704,
+          "embedded_family": "Pretendard",
+          "url": "https://raw.githubusercontent.com/orioncactus/pretendard/v1.3.9/packages/pretendard/dist/public/static/Pretendard-SemiBold.otf"
+        },
+        {
+          "file": "Pretendard-Bold.otf",
+          "weight": 700,
+          "sha256": "2e91915fab54df71cc9598ebf608b2bdb54c6fe3c066ac61dff0bc44fca71cc7",
+          "size": 1576660,
+          "embedded_family": "Pretendard",
+          "url": "https://raw.githubusercontent.com/orioncactus/pretendard/v1.3.9/packages/pretendard/dist/public/static/Pretendard-Bold.otf"
+        },
+        {
+          "file": "Pretendard-ExtraBold.otf",
+          "weight": 800,
+          "sha256": "c35fe941b7568d52a96010561540e47f9d3948dfde66ba25bc1908233e0a40cd",
+          "size": 1568512,
+          "embedded_family": "Pretendard",
+          "url": "https://raw.githubusercontent.com/orioncactus/pretendard/v1.3.9/packages/pretendard/dist/public/static/Pretendard-ExtraBold.otf"
+        },
+        {
+          "file": "Pretendard-Black.otf",
+          "weight": 900,
+          "sha256": "94628b0bcea8936b6e5c30d98d685eb9bbaffb0fe2ed255542ecc656c248e021",
+          "size": 1559552,
+          "embedded_family": "Pretendard",
+          "url": "https://raw.githubusercontent.com/orioncactus/pretendard/v1.3.9/packages/pretendard/dist/public/static/Pretendard-Black.otf"
+        }
+      ]
+    },
+    "paperlogy": {
+      "family": "Paperlogy",
+      "page": "https://freesentation.blog/paperlogyfont",
+      "license": {
+        "name": "SIL OFL 1.1",
+        "commercial_video": true,
+        "summary_ko": "상업 이용 가능(영상·광고·SNS). 서체 파일만 따로 파는 것은 금지.",
+        "url": "https://freesentation.blog/paperlogyfont",
+        "checked": "2026-10-21"
+      },
+      "status": "ok",
+      "files": [
+        {
+          "file": "Paperlogy-3Light.ttf",
+          "weight": 300,
+          "sha256": "7e92cd3075e088e4fd139da64e7a46f3102b8b8797eee5c1ccfc37b13a5a7794",
+          "size": 1314504,
+          "embedded_family": "Paperlogy",
+          "in_archive": "Paperlogy-3Light.ttf"
+        },
+        {
+          "file": "Paperlogy-4Regular.ttf",
+          "weight": 400,
+          "sha256": "05e1021e3de620dddc97875342e2be1a94c5f8e9b9f792bd16c4c1d0085343b3",
+          "size": 1312616,
+          "embedded_family": "Paperlogy",
+          "in_archive": "Paperlogy-4Regular.ttf"
+        },
+        {
+          "file": "Paperlogy-5Medium.ttf",
+          "weight": 500,
+          "sha256": "f3c97ace885bb7d2a53a73dc71d832fa79988d5f546c2562abbb87aa07492f4b",
+          "size": 1311560,
+          "embedded_family": "Paperlogy",
+          "in_archive": "Paperlogy-5Medium.ttf"
+        },
+        {
+          "file": "Paperlogy-6SemiBold.ttf",
+          "weight": 600,
+          "sha256": "ca92034a1c4602a57c55434dfdbf8428a0bb88ac84a99a5effec1a41f0118127",
+          "size": 1309568,
+          "embedded_family": "Paperlogy",
+          "in_archive": "Paperlogy-6SemiBold.ttf"
+        },
+        {
+          "file": "Paperlogy-7Bold.ttf",
+          "weight": 700,
+          "sha256": "7effb892621474e9c2a9112f482eb87dd25b65a470e5ae5971be5a68d89ad89b",
+          "size": 1307936,
+          "embedded_family": "Paperlogy",
+          "in_archive": "Paperlogy-7Bold.ttf"
+        },
+        {
+          "file": "Paperlogy-8ExtraBold.ttf",
+          "weight": 800,
+          "sha256": "fb0324f8ac057e50f4f4632331617e347bfe5a04184f7b0db514be682fb6b25c",
+          "size": 1304560,
+          "embedded_family": "Paperlogy",
+          "in_archive": "Paperlogy-8ExtraBold.ttf"
+        },
+        {
+          "file": "Paperlogy-9Black.ttf",
+          "weight": 900,
+          "sha256": "9a2149095d72ae268abb3acf6a3a6ab4adcae8c0ebb98999bd2d607f22149bc0",
+          "size": 1305192,
+          "embedded_family": "Paperlogy",
+          "in_archive": "Paperlogy-9Black.ttf"
+        }
+      ],
+      "archive": {
+        "url": "https://github.com/Freesentation/paperlogy/raw/refs/heads/main/Paperlogy-1.001.zip",
+        "sha256": "6ffa5c8fc7539c61f419dcd2c4dd714556412f2455d26399e83792968c7b23d6",
+        "size": 5609426
+      }
+    },
+    "galmuri": {
+      "family": "Galmuri11",
+      "page": "https://github.com/quiple/galmuri",
+      "license": {
+        "name": "SIL OFL 1.1",
+        "commercial_video": true,
+        "summary_ko": "상업 이용 가능(영상·광고·SNS). 서체 파일만 따로 파는 것은 금지.",
+        "url": "https://github.com/quiple/galmuri/blob/main/ofl.md",
+        "checked": "2026-10-21"
+      },
+      "status": "ok",
+      "files": [
+        {
+          "file": "Galmuri11.ttf",
+          "weight": 400,
+          "sha256": "2c709890595668f7bdb6df408420fda957dde0288e95b31a1cc17a2ab98b4b4f",
+          "size": 5376428,
+          "embedded_family": "Galmuri11",
+          "url": "https://raw.githubusercontent.com/quiple/galmuri/v2.40.4/dist/Galmuri11.ttf"
+        },
+        {
+          "file": "Galmuri11-Bold.ttf",
+          "weight": 700,
+          "sha256": "5265b2f437fe81f0c8095b44c0173dd9a276b58a42552bf983f21c0e69e6e8af",
+          "size": 2613660,
+          "embedded_family": "Galmuri11",
+          "url": "https://raw.githubusercontent.com/quiple/galmuri/v2.40.4/dist/Galmuri11-Bold.ttf"
+        }
+      ]
+    },
+    "bm-jua": {
+      "family": "BM JUA",
+      "page": "https://www.woowahan.com/fonts",
+      "license": {
+        "name": "SIL OFL 1.1",
+        "commercial_video": true,
+        "summary_ko": "상업 이용 가능(영상·광고·SNS). 서체 파일만 따로 파는 것은 금지.",
+        "url": "https://www.woowahan.com/fonts",
+        "checked": "2026-10-21"
+      },
+      "status": "ok",
+      "files": [
+        {
+          "file": "BMJUA_otf.otf",
+          "weight": 400,
+          "sha256": "93a5f9606eb054a9e0be2bc65bfe3ff099adfddb19f2d1169740ee862a6d174e",
+          "size": 1302452,
+          "embedded_family": "BM JUA_OTF",
+          "url": "https://woowahan-cdn.woowahan.com/static/fonts/BMJUA_otf.otf"
+        }
+      ]
+    },
+    "bm-dohyeon": {
+      "family": "BM DoHyeon",
+      "page": "https://www.woowahan.com/fonts",
+      "license": {
+        "name": "SIL OFL 1.1",
+        "commercial_video": true,
+        "summary_ko": "상업 이용 가능(영상·광고·SNS). 서체 파일만 따로 파는 것은 금지.",
+        "url": "https://www.woowahan.com/fonts",
+        "checked": "2026-10-21"
+      },
+      "status": "ok",
+      "files": [
+        {
+          "file": "BMDOHYEON_otf.otf",
+          "weight": 400,
+          "sha256": "7d056916a8f67af5c6b098422a101b29713c66023a237c9b18efade3d6bec19e",
+          "size": 651836,
+          "embedded_family": "BM DoHyeon OTF",
+          "url": "https://woowahan-cdn.woowahan.com/static/fonts/BMDOHYEON_otf.otf"
+        }
+      ]
+    },
+    "bm-yeonsung": {
+      "family": "BM YEONSUNG",
+      "page": "https://www.woowahan.com/fonts",
+      "license": {
+        "name": "SIL OFL 1.1",
+        "commercial_video": true,
+        "summary_ko": "상업 이용 가능(영상·광고·SNS). 서체 파일만 따로 파는 것은 금지.",
+        "url": "https://www.woowahan.com/fonts",
+        "checked": "2026-10-21"
+      },
+      "status": "ok",
+      "files": [
+        {
+          "file": "BMYEONSUNG_otf.otf",
+          "weight": 400,
+          "sha256": "8d018e885b7bbf28c0e1bbec932306085badebc2c6c011e2a356a53fa97a006c",
+          "size": 874464,
+          "embedded_family": "BM YEONSUNG OTF",
+          "url": "https://woowahan-cdn.woowahan.com/static/fonts/BMYEONSUNG_otf.otf"
+        }
+      ]
+    },
+    "gaegu": {
+      "family": "Gaegu",
+      "page": "https://fonts.google.com/specimen/Gaegu",
+      "license": {
+        "name": "SIL OFL 1.1",
+        "commercial_video": true,
+        "summary_ko": "상업 이용 가능(영상·광고·SNS). 서체 파일만 따로 파는 것은 금지.",
+        "url": "https://github.com/google/fonts/tree/main/ofl/gaegu",
+        "checked": "2026-10-21"
+      },
+      "status": "ok",
+      "files": [
+        {
+          "file": "Gaegu-Light.ttf",
+          "weight": 300,
+          "sha256": "da44ad6e5823819599ec42e1a516f23002cc0e72f968f93bd49e793360cd77ca",
+          "size": 3213004,
+          "embedded_family": "Gaegu",
+          "url": "https://raw.githubusercontent.com/google/fonts/47d54ca1ebb14fd864695f1d39dc734f39017c33/ofl/gaegu/Gaegu-Light.ttf"
+        },
+        {
+          "file": "Gaegu-Regular.ttf",
+          "weight": 400,
+          "sha256": "aa52c98336f7c62e2896fc8b12b56a75d5b476d88a2f104b0980f4f7ce0adfc3",
+          "size": 3165816,
+          "embedded_family": "Gaegu",
+          "url": "https://raw.githubusercontent.com/google/fonts/47d54ca1ebb14fd864695f1d39dc734f39017c33/ofl/gaegu/Gaegu-Regular.ttf"
+        },
+        {
+          "file": "Gaegu-Bold.ttf",
+          "weight": 700,
+          "sha256": "cc38a4af9506a45254d1ce07c589ec473d9e5f0be319e5a77b17c214903f8c1c",
+          "size": 2962664,
+          "embedded_family": "Gaegu",
+          "url": "https://raw.githubusercontent.com/google/fonts/47d54ca1ebb14fd864695f1d39dc734f39017c33/ofl/gaegu/Gaegu-Bold.ttf"
+        }
+      ]
+    },
+    "nanum-pen-script": {
+      "family": "Nanum Pen Script",
+      "page": "https://fonts.google.com/specimen/Nanum+Pen+Script",
+      "license": {
+        "name": "SIL OFL 1.1",
+        "commercial_video": true,
+        "summary_ko": "상업 이용 가능(영상·광고·SNS). 서체 파일만 따로 파는 것은 금지.",
+        "url": "https://github.com/google/fonts/tree/main/ofl/nanumpenscript",
+        "checked": "2026-10-21"
+      },
+      "status": "ok",
+      "files": [
+        {
+          "file": "NanumPenScript-Regular.ttf",
+          "weight": 400,
+          "sha256": "6f0d1ab29c7894010dc88831fb7a0a51edb79136e450344183de5b1a8b52bd43",
+          "size": 3201664,
+          "embedded_family": "Nanum Pen",
+          "url": "https://raw.githubusercontent.com/google/fonts/47d54ca1ebb14fd864695f1d39dc734f39017c33/ofl/nanumpenscript/NanumPenScript-Regular.ttf"
+        }
+      ]
+    },
+    "gamja-flower": {
+      "family": "Gamja Flower",
+      "page": "https://fonts.google.com/specimen/Gamja+Flower",
+      "license": {
+        "name": "SIL OFL 1.1",
+        "commercial_video": true,
+        "summary_ko": "상업 이용 가능(영상·광고·SNS). 서체 파일만 따로 파는 것은 금지.",
+        "url": "https://github.com/google/fonts/tree/main/ofl/gamjaflower",
+        "checked": "2026-10-21"
+      },
+      "status": "ok",
+      "files": [
+        {
+          "file": "GamjaFlower-Regular.ttf",
+          "weight": 400,
+          "sha256": "ece32819ed58536355a49a095b0cdfdd3b8ef9081c5ed9ca1cef8f5d999ae1ac",
+          "size": 12615444,
+          "embedded_family": "Gamja Flower",
+          "url": "https://raw.githubusercontent.com/google/fonts/47d54ca1ebb14fd864695f1d39dc734f39017c33/ofl/gamjaflower/GamjaFlower-Regular.ttf"
+        }
+      ]
+    },
+    "single-day": {
+      "family": "Single Day",
+      "page": "https://fonts.google.com/specimen/Single+Day",
+      "license": {
+        "name": "SIL OFL 1.1",
+        "commercial_video": true,
+        "summary_ko": "상업 이용 가능(영상·광고·SNS). 서체 파일만 따로 파는 것은 금지.",
+        "url": "https://github.com/google/fonts/tree/main/ofl/singleday",
+        "checked": "2026-10-21"
+      },
+      "status": "ok",
+      "files": [
+        {
+          "file": "SingleDay-Regular.ttf",
+          "weight": 400,
+          "sha256": "716ff67a4b0675b35c26d60a4bb83173f7d153ab754474ed36c3369593ca1ca8",
+          "size": 816524,
+          "embedded_family": "Single Day",
+          "url": "https://raw.githubusercontent.com/google/fonts/47d54ca1ebb14fd864695f1d39dc734f39017c33/ofl/singleday/SingleDay-Regular.ttf"
+        }
+      ]
+    },
+    "cute-font": {
+      "family": "Cute Font",
+      "page": "https://fonts.google.com/specimen/Cute+Font",
+      "license": {
+        "name": "SIL OFL 1.1",
+        "commercial_video": true,
+        "summary_ko": "상업 이용 가능(영상·광고·SNS). 서체 파일만 따로 파는 것은 금지.",
+        "url": "https://github.com/google/fonts/tree/main/ofl/cutefont",
+        "checked": "2026-10-21"
+      },
+      "status": "ok",
+      "files": [
+        {
+          "file": "CuteFont-Regular.ttf",
+          "weight": 400,
+          "sha256": "c403227fe6288a8c1423ca48e93fd7efc81e3b81053f7d17adcf659bd95fa4c3",
+          "size": 1027936,
+          "embedded_family": "Cute Font",
+          "url": "https://raw.githubusercontent.com/google/fonts/47d54ca1ebb14fd864695f1d39dc734f39017c33/ofl/cutefont/CuteFont-Regular.ttf"
+        }
+      ]
+    },
+    "gowun-batang": {
+      "family": "Gowun Batang",
+      "page": "https://fonts.google.com/specimen/Gowun+Batang",
+      "license": {
+        "name": "SIL OFL 1.1",
+        "commercial_video": true,
+        "summary_ko": "상업 이용 가능(영상·광고·SNS). 서체 파일만 따로 파는 것은 금지.",
+        "url": "https://github.com/google/fonts/tree/main/ofl/gowunbatang",
+        "checked": "2026-10-21"
+      },
+      "status": "ok",
+      "files": [
+        {
+          "file": "GowunBatang-Regular.ttf",
+          "weight": 400,
+          "sha256": "466c593e7147412e748af4856d5ad14709b5a860bdf62b9c2546f2c5874e9849",
+          "size": 8433296,
+          "embedded_family": "Gowun Batang",
+          "url": "https://raw.githubusercontent.com/google/fonts/47d54ca1ebb14fd864695f1d39dc734f39017c33/ofl/gowunbatang/GowunBatang-Regular.ttf"
+        },
+        {
+          "file": "GowunBatang-Bold.ttf",
+          "weight": 700,
+          "sha256": "dbfcaa646e5831e7478524924f02906f550285a5050699b4e38c9950b3ec4b94",
+          "size": 8178712,
+          "embedded_family": "Gowun Batang",
+          "url": "https://raw.githubusercontent.com/google/fonts/47d54ca1ebb14fd864695f1d39dc734f39017c33/ofl/gowunbatang/GowunBatang-Bold.ttf"
+        }
+      ]
+    },
+    "gowun-dodum": {
+      "family": "Gowun Dodum",
+      "page": "https://fonts.google.com/specimen/Gowun+Dodum",
+      "license": {
+        "name": "SIL OFL 1.1",
+        "commercial_video": true,
+        "summary_ko": "상업 이용 가능(영상·광고·SNS). 서체 파일만 따로 파는 것은 금지.",
+        "url": "https://github.com/google/fonts/tree/main/ofl/gowundodum",
+        "checked": "2026-10-21"
+      },
+      "status": "ok",
+      "files": [
+        {
+          "file": "GowunDodum-Regular.ttf",
+          "weight": 400,
+          "sha256": "a6e457933227483a11758fd0947bc74422a106d46f0bf057fdaa5af94a30067d",
+          "size": 7229088,
+          "embedded_family": "Gowun Dodum",
+          "url": "https://raw.githubusercontent.com/google/fonts/47d54ca1ebb14fd864695f1d39dc734f39017c33/ofl/gowundodum/GowunDodum-Regular.ttf"
+        }
+      ]
+    },
+    "black-han-sans": {
+      "family": "Black Han Sans",
+      "page": "https://fonts.google.com/specimen/Black+Han+Sans",
+      "license": {
+        "name": "SIL OFL 1.1",
+        "commercial_video": true,
+        "summary_ko": "상업 이용 가능(영상·광고·SNS). 서체 파일만 따로 파는 것은 금지.",
+        "url": "https://github.com/google/fonts/tree/main/ofl/blackhansans",
+        "checked": "2026-10-21"
+      },
+      "status": "ok",
+      "files": [
+        {
+          "file": "BlackHanSans-Regular.ttf",
+          "weight": 400,
+          "sha256": "31960809284026681774a8e52dc19ebcad26cf69b0ad9d560f288296fbb52739",
+          "size": 998424,
+          "embedded_family": "Black Han Sans",
+          "url": "https://raw.githubusercontent.com/google/fonts/47d54ca1ebb14fd864695f1d39dc734f39017c33/ofl/blackhansans/BlackHanSans-Regular.ttf"
+        }
+      ]
+    },
+    "dongle": {
+      "family": "Dongle",
+      "page": "https://fonts.google.com/specimen/Dongle",
+      "license": {
+        "name": "SIL OFL 1.1",
+        "commercial_video": true,
+        "summary_ko": "상업 이용 가능(영상·광고·SNS). 서체 파일만 따로 파는 것은 금지.",
+        "url": "https://github.com/google/fonts/tree/main/ofl/dongle",
+        "checked": "2026-10-21"
+      },
+      "status": "ok",
+      "files": [
+        {
+          "file": "Dongle-Light.ttf",
+          "weight": 300,
+          "sha256": "bb04e03dbe44fb0c619434f31565e62b5bac67229d5ed72eeac69c2e74e9a45c",
+          "size": 4389060,
+          "embedded_family": "Dongle",
+          "url": "https://raw.githubusercontent.com/google/fonts/47d54ca1ebb14fd864695f1d39dc734f39017c33/ofl/dongle/Dongle-Light.ttf"
+        },
+        {
+          "file": "Dongle-Regular.ttf",
+          "weight": 400,
+          "sha256": "2966e7a9d312a868e2b5477bf9a3e59b8ce16beb76e7e52305ab5897d1ce9741",
+          "size": 4458600,
+          "embedded_family": "Dongle",
+          "url": "https://raw.githubusercontent.com/google/fonts/47d54ca1ebb14fd864695f1d39dc734f39017c33/ofl/dongle/Dongle-Regular.ttf"
+        },
+        {
+          "file": "Dongle-Bold.ttf",
+          "weight": 700,
+          "sha256": "944c498c0d1a1832ab36f173b1b3aa5ae77b2a914e00c4d79e05338fae36472d",
+          "size": 4476536,
+          "embedded_family": "Dongle",
+          "url": "https://raw.githubusercontent.com/google/fonts/47d54ca1ebb14fd864695f1d39dc734f39017c33/ofl/dongle/Dongle-Bold.ttf"
+        }
+      ]
+    },
+    "sunflower": {
+      "family": "Sunflower",
+      "page": "https://fonts.google.com/specimen/Sunflower",
+      "license": {
+        "name": "SIL OFL 1.1",
+        "commercial_video": true,
+        "summary_ko": "상업 이용 가능(영상·광고·SNS). 서체 파일만 따로 파는 것은 금지.",
+        "url": "https://github.com/google/fonts/tree/main/ofl/sunflower",
+        "checked": "2026-10-21"
+      },
+      "status": "ok",
+      "files": [
+        {
+          "file": "Sunflower-Light.ttf",
+          "weight": 300,
+          "sha256": "dd9fb97aa9ec1fdb65e0328513d9c54c114fba41decca1d32a1e1ed992e255c5",
+          "size": 758332,
+          "embedded_family": "Sunflower",
+          "url": "https://raw.githubusercontent.com/google/fonts/47d54ca1ebb14fd864695f1d39dc734f39017c33/ofl/sunflower/Sunflower-Light.ttf"
+        },
+        {
+          "file": "Sunflower-Medium.ttf",
+          "weight": 500,
+          "sha256": "6e216d6b2f77a850f6b73be25633d09e03385dfa63a3a632f9e7d83a90ea7f79",
+          "size": 770536,
+          "embedded_family": "Sunflower",
+          "url": "https://raw.githubusercontent.com/google/fonts/47d54ca1ebb14fd864695f1d39dc734f39017c33/ofl/sunflower/Sunflower-Medium.ttf"
+        },
+        {
+          "file": "Sunflower-Bold.ttf",
+          "weight": 700,
+          "sha256": "6b033627817f6619433afe82028013dc45a78ff82406b1dbe5b16e1bbc370e0a",
+          "size": 746300,
+          "embedded_family": "Sunflower",
+          "url": "https://raw.githubusercontent.com/google/fonts/47d54ca1ebb14fd864695f1d39dc734f39017c33/ofl/sunflower/Sunflower-Bold.ttf"
+        }
+      ]
+    },
+    "gothic-a1": {
+      "family": "Gothic A1",
+      "page": "https://fonts.google.com/specimen/Gothic+A1",
+      "license": {
+        "name": "SIL OFL 1.1",
+        "commercial_video": true,
+        "summary_ko": "상업 이용 가능(영상·광고·SNS). 서체 파일만 따로 파는 것은 금지.",
+        "url": "https://github.com/google/fonts/tree/main/ofl/gothica1",
+        "checked": "2026-10-21"
+      },
+      "status": "ok",
+      "files": [
+        {
+          "file": "GothicA1-Regular.ttf",
+          "weight": 400,
+          "sha256": "211151bea98098c579610ab1114bb1bfe909057207db561f357b896d076c21ac",
+          "size": 2295400,
+          "embedded_family": "Gothic A1",
+          "url": "https://raw.githubusercontent.com/google/fonts/47d54ca1ebb14fd864695f1d39dc734f39017c33/ofl/gothica1/GothicA1-Regular.ttf"
+        },
+        {
+          "file": "GothicA1-Bold.ttf",
+          "weight": 700,
+          "sha256": "2e883fa0ae548000996258b4101f2bb732a28b197264f49621a2cb16d6e9f126",
+          "size": 2287068,
+          "embedded_family": "Gothic A1",
+          "url": "https://raw.githubusercontent.com/google/fonts/47d54ca1ebb14fd864695f1d39dc734f39017c33/ofl/gothica1/GothicA1-Bold.ttf"
+        },
+        {
+          "file": "GothicA1-Black.ttf",
+          "weight": 900,
+          "sha256": "6398ff5c6923c74cb453390892dcb982ec0a6c43b35da8590a8f32702d8c079d",
+          "size": 2260752,
+          "embedded_family": "Gothic A1",
+          "url": "https://raw.githubusercontent.com/google/fonts/47d54ca1ebb14fd864695f1d39dc734f39017c33/ofl/gothica1/GothicA1-Black.ttf"
+        }
+      ]
+    },
+    "noto-sans-kr": {
+      "family": "Noto Sans KR",
+      "page": "https://fonts.google.com/specimen/Noto+Sans+KR",
+      "license": {
+        "name": "SIL OFL 1.1",
+        "commercial_video": true,
+        "summary_ko": "상업 이용 가능(영상·광고·SNS). 서체 파일만 따로 파는 것은 금지.",
+        "url": "https://github.com/google/fonts/tree/main/ofl/notosanskr",
+        "checked": "2026-10-21"
+      },
+      "status": "ok",
+      "files": [
+        {
+          "file": "NotoSansKR[wght].ttf",
+          "weight": "100 900",
+          "sha256": "194018e6b2b293a7964f037b25c0249ce1418bc9ab3c971060a03aa57861e252",
+          "size": 10414588,
+          "embedded_family": "Noto Sans KR",
+          "url": "https://raw.githubusercontent.com/google/fonts/47d54ca1ebb14fd864695f1d39dc734f39017c33/ofl/notosanskr/NotoSansKR[wght].ttf"
+        }
+      ]
+    },
+    "hahmlet": {
+      "family": "Hahmlet",
+      "page": "https://fonts.google.com/specimen/Hahmlet",
+      "license": {
+        "name": "SIL OFL 1.1",
+        "commercial_video": true,
+        "summary_ko": "상업 이용 가능(영상·광고·SNS). 서체 파일만 따로 파는 것은 금지.",
+        "url": "https://github.com/google/fonts/tree/main/ofl/hahmlet",
+        "checked": "2026-10-21"
+      },
+      "status": "ok",
+      "files": [
+        {
+          "file": "Hahmlet[wght].ttf",
+          "weight": "100 900",
+          "sha256": "892bffe530255770a7435226154a02f519055ff6bedf64254f37f21d15a59279",
+          "size": 3559144,
+          "embedded_family": "Hahmlet",
+          "url": "https://raw.githubusercontent.com/google/fonts/47d54ca1ebb14fd864695f1d39dc734f39017c33/ofl/hahmlet/Hahmlet[wght].ttf"
+        }
+      ]
+    },
+    "chosun-gulim": {
+      "family": "ChosunGu",
+      "page": "https://event.chosun.com/100/100font.html",
+      "status": "ok",
+      "license": {
+        "name": "조선일보 전용서체 무료 배포",
+        "url": "https://event.chosun.com/100/100font.html",
+        "commercial_video": true,
+        "summary_ko": "개인·기업 무료, 자유 배포 가능. 대가를 받거나 수정해 판매하는 것은 금지, 배포된 형태 그대로 사용.",
+        "checked": "2026-10-21"
+      },
+      "files": [
+        {
+          "file": "ChosunGu.TTF",
+          "weight": 400,
+          "sha256": "d6fab61a754bc7bfd0e5e4259b3ab4156f0386a0ada0679329a31d130f38da81",
+          "size": 4972060,
+          "embedded_family": "조선굴림체",
+          "in_archive": "ChosunGu.TTF"
+        }
+      ],
+      "archive": {
+        "url": "https://fontdown.chosun.com/100/ChosunGu.zip",
+        "sha256": "ad1449ce785fe1b476f7693ff2f41b98e63aed74e754febbc219612d4e0a8872",
+        "size": 2154532
+      }
+    },
+    "cookierun": {
+      "family": "CookieRun",
+      "page": "https://www.cookierunfont.com/",
+      "status": "conditional",
+      "license": {
+        "name": "쿠키런체 라이선스(2024.05)",
+        "url": "https://www.cookierunfont.com/static/download/License_ko_en.pdf",
+        "commercial_video": true,
+        "summary_ko": "상업 이용 가능. 단 게임 업계(게임 광고·마케팅 포함)는 사용 금지. 쿠키런 딩벳 글자(U+E000~E009)는 상업 사용 금지. 수정본 재배포·판매 금지.",
+        "checked": "2026-10-21"
+      },
+      "files": [
+        {
+          "file": "CookieRun Regular.otf",
+          "weight": 400,
+          "sha256": "03f65b0554918732d843c72e7b45658f9cca9e89379df9eb0ec2b1ae22cb1aa4",
+          "size": 948700,
+          "embedded_family": "CookieRunOTF",
+          "in_archive": "CookieRunFont_OTF/CookieRun Regular.otf"
+        },
+        {
+          "file": "CookieRun Bold.otf",
+          "weight": 700,
+          "sha256": "40d69b9a50a83c61432a2e60735635e55354046d9210d327d2e31c3cdf89725a",
+          "size": 978824,
+          "embedded_family": "CookieRunOTF",
+          "in_archive": "CookieRunFont_OTF/CookieRun Bold.otf"
+        },
+        {
+          "file": "CookieRun Black.otf",
+          "weight": 900,
+          "sha256": "81daedeaea218e861bedef7b1ef2be7185c63523e32b111438e0260f54788462",
+          "size": 929740,
+          "embedded_family": "CookieRunOTF",
+          "in_archive": "CookieRunFont_OTF/CookieRun Black.otf"
+        }
+      ],
+      "archive": {
+        "url": "https://www.cookierunfont.com/static/download/CookieRunFont_OTF.zip",
+        "sha256": "b6b51e1f4edf677c57de7d6b04a85b2638da9b482c313d93e46ff7ea5c4d207c",
+        "size": 1278861
+      }
+    },
+    "ownglyph-euiyeon": {
+      "family": "Ownglyph EuiyeonChae",
+      "page": "https://www.ownglyph.com/trial/368dc898-8353-490d-9a65-c8fe9264c8f3",
+      "status": "conditional",
+      "license": {
+        "name": "온글잎 무료 서체",
+        "url": "https://noonnu.cc/en/font_page/667",
+        "commercial_video": true,
+        "summary_ko": "영상(유튜브·광고·자막) 사용 가능, 파일 수정·재배포·판매 금지. 공식 페이지에 라이선스 원문이 없어 2차 출처(눈누·산돌구름) 기준.",
+        "checked": "2026-10-21"
+      },
+      "files": [
+        {
+          "file": "ownglyph-euiyeon.ttf",
+          "weight": 400,
+          "sha256": "5e6e2160323bb033b94f69a679716d681807fc2b37309c7b8cb00df2c6a55374",
+          "size": 8146100,
+          "embedded_family": "Ownglyph EuiyeonChae",
+          "url": "https://www.ownglyph.com/api/s3/downloadFont?fUID=368dc898-8353-490d-9a65-c8fe9264c8f3&isWadiz=false"
+        }
+      ]
+    },
+    "kim-wildgag": {
+      "family": "[KIM]WILDgag",
+      "page": "https://cafe.naver.com/kimfont?iframe_url_utf8=%2FArticleRead.nhn%253Fclubid%3D31432251%2526articleid%3D7",
+      "status": "conditional",
+      "license": {
+        "name": "[김씨]와일드각 무료 서체",
+        "url": "https://cafe.naver.com/kimfont?iframe_url_utf8=%2FArticleRead.nhn%253Fclubid%3D31432251%2526articleid%3D7",
+        "commercial_video": true,
+        "summary_ko": "개인·기업 무료, 상업 사용 가능. 다운로드 링크 공유 가능(명시). 수정·유료 판매·다른 사이트 업로드 금지, 출처 표기 권장.",
+        "checked": "2026-10-21"
+      },
+      "note_ko": "카페 첨부 주소라 작가가 파일을 다시 올리면 바뀐다. 실패하면 page 주소에서 새 첨부 주소를 찾는다.",
+      "files": [
+        {
+          "file": "kim-wildgag.ttf",
+          "weight": 700,
+          "sha256": "cfd9d50606762ce17ff5a5bbea948495995730099994b4796413b80f43627630",
+          "size": 1214516,
+          "embedded_family": "[KIM]WILDgag_Bold",
+          "url": "https://downapi.cafe.naver.com/v1.0/cafes/article/file/74875978-a049-11f1-b2d4-0050569e26ec/download"
+        }
+      ]
+    },
+    "memoment-kkukkukk": {
+      "family": "MemomentKkukkukk",
+      "page": "https://www.memoment.kr/font",
+      "status": "manual",
+      "license": {
+        "name": "메모먼트 서체",
+        "url": "https://mem0ment.notion.site/38ea7af66521805699d1e29efed3c920",
+        "commercial_video": true,
+        "summary_ko": "개인·상업 목적 자유 사용(유튜브·SNS 포함). 파일 수정·재배포·판매 금지.",
+        "checked": "2026-10-21"
+      },
+      "note_ko": "회원가입·로그인 후 받을 수 있어 자동 설치 불가. 사용자가 직접 받아야 한다.",
+      "files": []
+    },
+    "wanted-sans": {
+      "family": "Wanted Sans",
+      "page": "https://github.com/wanteddev/wanted-sans",
+      "license": {
+        "name": "SIL OFL 1.1",
+        "commercial_video": true,
+        "summary_ko": "상업 이용 가능(영상·광고·SNS). 서체 파일만 따로 파는 것은 금지.",
+        "url": "https://github.com/wanteddev/wanted-sans/blob/main/OFL.txt",
+        "checked": "2026-10-21"
+      },
+      "status": "ok",
+      "files": [
+        {
+          "file": "WantedSans-Medium.otf",
+          "weight": 500,
+          "sha256": "7dad2dfda91663fb8cf98907dc7839c1fa89ddb3a8e0b98dffe55a6ebaff2604",
+          "size": 1360032,
+          "embedded_family": "Wanted Sans",
+          "in_archive": "otf/WantedSans-Medium.otf"
+        },
+        {
+          "file": "WantedSans-SemiBold.otf",
+          "weight": 600,
+          "sha256": "b17b0a5979c870965a9c174082f71fb0f6c4ea09ad6db28f6327995db11f65fc",
+          "size": 1357544,
+          "embedded_family": "Wanted Sans",
+          "in_archive": "otf/WantedSans-SemiBold.otf"
+        },
+        {
+          "file": "WantedSans-Bold.otf",
+          "weight": 700,
+          "sha256": "bf29dc540812833b954ae2531a119256305849530d8e191def07f4a9cdeea5c7",
+          "size": 1349152,
+          "embedded_family": "Wanted Sans",
+          "in_archive": "otf/WantedSans-Bold.otf"
+        }
+      ],
+      "archive": {
+        "url": "https://github.com/wanteddev/wanted-sans/releases/download/v1.0.3/WantedSans-1.0.3.zip",
+        "sha256": "e0734c1e29426d2a6213650383fec37051145fccaed8360c8fe30d75321d98ab",
+        "size": 21656532
+      }
+    },
+    "neodgm": {
+      "family": "NeoDunggeunmo",
+      "page": "https://github.com/neodgm/neodgm",
+      "license": {
+        "name": "SIL OFL 1.1",
+        "commercial_video": true,
+        "summary_ko": "상업 이용 가능(영상·광고·SNS). 서체 파일만 따로 파는 것은 금지.",
+        "url": "https://github.com/neodgm/neodgm/blob/main/LICENSE.txt",
+        "checked": "2026-10-21"
+      },
+      "status": "ok",
+      "files": [
+        {
+          "file": "neodgm.ttf",
+          "weight": 400,
+          "sha256": "562c7812312cd2c878de8e7aed9fb8c25c5291480aab1a6b35627215fb101595",
+          "size": 665904,
+          "embedded_family": "NeoDunggeunmo",
+          "url": "https://github.com/neodgm/neodgm/releases/download/v1.530/neodgm.ttf"
+        }
+      ]
+    },
+    "neurimbo-gothic": {
+      "family": "neurimboGothic",
+      "page": "https://nyangmanfont.tistory.com/3",
+      "status": "conditional",
+      "license": {
+        "name": "느림보고딕 약관(냥만폰트작업실)",
+        "url": "https://nyangmanfont.tistory.com/3",
+        "commercial_video": true,
+        "summary_ko": "개인·기업 무료, 영상 포함 상업 사용 가능. 파일 수정·복사·재배포·판매 금지. 이 서체로 만든 결과물을 제작자가 홍보에 쓸 수 있다.",
+        "checked": "2026-10-21"
+      },
+      "note_ko": "제작자 구글 드라이브 주소라 파일을 다시 올리면 바뀐다. 실패하면 page에서 새 주소를 찾는다.",
+      "files": [
+        {
+          "file": "neurimbo-gothic.otf",
+          "weight": 400,
+          "sha256": "1ddf57e8899859bfb838c401f33ba61e0001a2501f0a59223a8908f88fa47a83",
+          "size": 272984,
+          "embedded_family": "neurimbo Gothic",
+          "url": "https://drive.usercontent.google.com/download?id=1UcuQkUp3dae6byanZhBXO_aJiCcpiiJo&export=download"
+        }
+      ]
+    },
+    "zen-serif": {
+      "family": "ZEN SERIF",
+      "page": "https://oddatelier.net/notice-board/oa-font-zen-serif/",
+      "status": "conditional",
+      "license": {
+        "name": "ZEN SERIF 사용 안내(OA엔터테인먼트)",
+        "url": "https://oddatelier.net/notice-board/oa-font-zen-serif/",
+        "commercial_video": true,
+        "summary_ko": "누구나 자유롭게 사용(영상 포함). 파일 판매·수정·재배포·다른 형식으로 변환 금지(woff2로 바꾸지 말고 otf 그대로 쓴다). BI·CI, AI 학습·NFT, 허락 없는 정치적 사용 금지.",
+        "checked": "2026-10-21"
+      },
+      "files": [
+        {
+          "file": "ZEN-SERIF-Regular.otf",
+          "weight": 400,
+          "sha256": "cafd0267636414ad2fdc6613380d260f179a421626ea587de110d25a7d042c3c",
+          "size": 520348,
+          "embedded_family": "ZEN SERIF",
+          "url": "https://oddatelier.net/wp-content/uploads/2025/09/ZEN-SERIF-Regular.otf"
+        }
+      ]
+    },
+    "jeju-myeongjo": {
+      "family": "JejuMyeongjo",
+      "page": "https://fonts.google.com/specimen/Jeju+Myeongjo",
+      "license": {
+        "name": "SIL OFL 1.1",
+        "commercial_video": true,
+        "summary_ko": "상업 이용 가능(영상·광고·SNS). 서체 파일만 따로 파는 것은 금지.",
+        "url": "https://github.com/google/fonts/tree/main/ofl/jejumyeongjo",
+        "checked": "2026-10-21"
+      },
+      "status": "ok",
+      "note_ko": "구글 폰트 OFL판(출처 표시 불필요). 제주도청판(JejuMyeongjoOTF)과 글자 모양은 같고 서체 이름만 다르다.",
+      "files": [
+        {
+          "file": "JejuMyeongjo-Regular.ttf",
+          "weight": 400,
+          "sha256": "41dfe08357bf3b57068e07a5ba3ed8d318e2b197324c1e147cb57d43e1028bf7",
+          "size": 9606356,
+          "embedded_family": "JejuMyeongjo",
+          "url": "https://raw.githubusercontent.com/google/fonts/47d54ca1ebb14fd864695f1d39dc734f39017c33/ofl/jejumyeongjo/JejuMyeongjo-Regular.ttf"
+        }
+      ]
+    },
+    "pak-yong-jun": {
+      "family": "Pak_Yong_jun",
+      "page": "http://kjywca.or.kr/wp_2ds/04_05.html",
+      "status": "conditional",
+      "license": {
+        "name": "박용준 투사회보체 사용 안내(광주YWCA 외)",
+        "url": "http://kjywca.or.kr/wp_2ds/04_05.html",
+        "commercial_video": true,
+        "summary_ko": "영상 자막 포함 상업 사용 가능. 배포처에서만 받아 쓰고 재배포·임베딩·판매 금지. 5·18 기념 서체라 쓰임에 유의.",
+        "checked": "2026-10-21"
+      },
+      "note_ko": "배포 주소가 http라서 sha256 확인이 꼭 필요하다(설치 스크립트가 확인한다).",
+      "files": [
+        {
+          "file": "Pak_Yong_jun.otf",
+          "weight": 400,
+          "sha256": "8cf621e5f837036e096680e7f93a6af7fb4c07382d23bc5295f10ed9cb4d844c",
+          "size": 8195876,
+          "embedded_family": "Pak_Yong_jun",
+          "url": "http://kjywca.or.kr/wp_data_pds/Pak_Yong_jun.otf"
+        }
+      ]
+    },
+    "hakgyoansim-wooju": {
+      "family": "HakgyoansimWooju",
+      "page": "https://copyright.keris.or.kr/wft/fntDwnldView?fntGrpId=GFT202301120000000000006",
+      "license": {
+        "name": "SIL OFL 1.1",
+        "commercial_video": true,
+        "summary_ko": "상업 이용 가능(영상·광고·SNS). 서체 파일만 따로 파는 것은 금지.",
+        "url": "https://copyright.keris.or.kr/wft/fntDwnldView?fntGrpId=GFT202301120000000000006",
+        "checked": "2026-10-21"
+      },
+      "status": "ok",
+      "note_ko": "고정 주소가 없어 안내 페이지 쿠키 → 다운로드 요청 순서로 받는다. 실패하면 page에서 직접 받는다.",
+      "files": [
+        {
+          "file": "HakgyoansimWoojuR.otf",
+          "weight": 400,
+          "sha256": "c6af15be9c1eb2710e5221e38cce823bbdc9d0c96698607174701432c697ed88",
+          "size": 892716,
+          "embedded_family": "Hakgyoansim Wooju",
+          "in_archive": "HakgyoansimWoojuR.otf"
+        }
+      ],
+      "archive": {
+        "url": "https://copyright.keris.or.kr/cmm/fntDwnldById",
+        "sha256": "ea754a20b83944a47f8ed070fcd95a9ef582643f54af9cf06dd261ad7d117d40",
+        "size": 666710,
+        "request": {
+          "session_page": "https://copyright.keris.or.kr/wft/fntDwnldView?fntGrpId=GFT202301120000000000006",
+          "method": "POST",
+          "form": {
+            "fntGrpId": "GFT202301120000000000006",
+            "fntFileId": "FTF202312080000000000120"
+          }
+        }
+      }
+    },
+    "gugi": {
+      "family": "Gugi",
+      "page": "https://fonts.google.com/specimen/Gugi",
+      "license": {
+        "name": "SIL OFL 1.1",
+        "commercial_video": true,
+        "summary_ko": "상업 이용 가능(영상·광고·SNS). 서체 파일만 따로 파는 것은 금지.",
+        "url": "https://github.com/google/fonts/tree/main/ofl/gugi",
+        "checked": "2026-10-21"
+      },
+      "status": "ok",
+      "files": [
+        {
+          "file": "Gugi-Regular.ttf",
+          "weight": 400,
+          "sha256": "c0b1f979979cfc309fb2438fa9464f96173353e0c4842cc7a5919658184ed9d3",
+          "size": 990856,
+          "embedded_family": "Gugi",
+          "url": "https://raw.githubusercontent.com/google/fonts/47d54ca1ebb14fd864695f1d39dc734f39017c33/ofl/gugi/Gugi-Regular.ttf"
+        }
+      ]
+    },
+    "distort": {
+      "family": "Distort",
+      "page": "https://www.peartype.kr/#font-twist",
+      "status": "paid",
+      "license": {
+        "name": "뒤틀림 라이선스(Pear Type Foundry)",
+        "url": "https://www.peartype.kr/#font-twist",
+        "commercial_video": false,
+        "summary_ko": "인쇄·웹·SNS 이미지는 무료. 유튜브·광고 등 영상은 별도 유료 라이선스(page에서 문의).",
+        "checked": "2026-10-21"
+      },
+      "note_ko": "릴스는 영상이라 무료 범위 밖. 툴킷에서는 대체 서체 gugi를 쓴다(10/21 오디씨 결정).",
+      "files": []
+    },
+    "yang-gujo-gothic": {
+      "family": "YangorganizationGothic",
+      "page": "https://m.blog.naver.com/yangfont/220394625268",
+      "status": "paid",
+      "license": {
+        "name": "양폰트 유료 라이선스",
+        "url": "https://m.blog.naver.com/yangfont/220394625268",
+        "commercial_video": true,
+        "summary_ko": "유료 서체(1종 기간 무제한 10,000원). 구매하면 개조·재배포 외 모든 용도 허가.",
+        "checked": "2026-10-21"
+      },
+      "note_ko": "툴킷 기본값은 대체 서체 bm-dohyeon. 원본을 쓰려면 사용자가 직접 구매한다.",
+      "files": []
+    },
+    "ssro-waterdrop": {
+      "family": "SSRO_WaterDrop_OTF",
+      "page": "https://www.ssro.net/media/media_view.jsp?bcate=fontdown&no=522910",
+      "status": "ok",
+      "license": {
+        "name": "스스로넷 무료 서체 약관(서울시립청소년미디어센터)",
+        "url": "https://www.ssro.net/media/media_view.jsp?bcate=fontdown&no=522910",
+        "commercial_video": true,
+        "summary_ko": "인쇄·웹·영상·포장지·임베딩·BI/CI 모두 사용 가능. 서체 파일 수정·복제·재배포·유료 판매 금지, 반사회적 제작물 금지.",
+        "checked": "2026-10-21"
+      },
+      "files": [
+        {
+          "file": "ssro-waterdrop.otf",
+          "weight": 400,
+          "sha256": "69cf9f70cf96fbfb9baf3665ffc60b187194b10a1bc70cb9c859466ba62f5882",
+          "size": 489680,
+          "embedded_family": "SSRO_WaterDrop_OTF",
+          "url": "https://www.ssro.net/data/fontdown/20250108114715426voxtqjdw.otf"
+        }
+      ]
+    },
+    "ef-jejudoldam": {
+      "family": "EF_jejudoldam",
+      "page": "https://earlyfont.com/ef-original/?idx=1",
+      "status": "manual",
+      "license": {
+        "name": "얼리폰트 무료 서체 라이선스",
+        "url": "https://earlyfont.com/ef-original/?idx=1",
+        "commercial_video": true,
+        "summary_ko": "영상 포함 모든 분야에 제한 없이 사용 가능(임베딩은 문의). 파일 재배포 금지.",
+        "checked": "2026-10-21"
+      },
+      "note_ko": "얼리폰트 쇼핑몰의 0원 상품이라 주문을 거쳐야 받을 수 있어 자동 설치 불가. 툴킷 기본값은 대체 서체 bm-jua.",
+      "files": []
+    },
+    "dx-spaceflight": {
+      "family": "XspaceflightStd",
+      "page": "https://www.sandollcloud.com/font/17009/XspaceflightStd",
+      "status": "paid",
+      "license": {
+        "name": "산돌구름 디엑스코리아 이용권",
+        "url": "https://www.sandollcloud.com/font-subscription/25/DXKOREA",
+        "commercial_video": true,
+        "summary_ko": "산돌구름 유료 구독(디엑스코리아 베이직) 기간에만 사용 가능, 1인 전용. 서체 파일을 주지 않고 앱으로만 활성화.",
+        "checked": "2026-10-21"
+      },
+      "note_ko": "툴킷 사용자가 받을 수 없어 기본값은 대체 서체 bm-jua(10/21).",
+      "files": []
+    },
+    "hs-jiptokki": {
+      "family": "HSJiptokki",
+      "page": "https://blog.naver.com/hp0/222895286224",
+      "status": "ok",
+      "license": {
+        "name": "토끼네활자공장 무료 서체 라이선스",
+        "url": "https://blog.naver.com/hp0/222895286224",
+        "commercial_video": true,
+        "summary_ko": "상업 이용 무료(영상 자막·유튜브 포함), 수정·복제·재배포 가능. 서체 파일 자체의 유료 판매만 금지.",
+        "checked": "2026-10-21"
+      },
+      "note_ko": "블로그 첨부라 주소가 매번 바뀐다. 설치 스크립트가 공식 글에서 그 순간의 주소를 뽑아 받고 sha256으로 확인한다.",
+      "files": [
+        {
+          "file": "HSJiptokki-Black.ttf",
+          "weight": 900,
+          "sha256": "e33b3f117e32afe39f1dd5b16e5bb0e45f78c55b6f69dec382e0e93db0d24235",
+          "size": 472032,
+          "embedded_family": "HS집토끼체",
+          "scrape": {
+            "page": "https://blog.naver.com/PostView.naver?blogId=hp0&logNo=222895286224",
+            "pattern": "https://download\\.blog\\.naver\\.com/open/[^\"' <>]+HSJiptokki-Black\\.ttf"
+          }
+        }
+      ]
+    },
+    "neujot": {
+      "family": "느좋체",
+      "page": null,
+      "status": "unavailable",
+      "license": {
+        "name": "SIL OFL 1.1 (파일 내부 표기)",
+        "url": "https://openfontlicense.org",
+        "commercial_video": true,
+        "summary_ko": "파일에는 OFL로 적혀 있으나 공식 배포처를 찾지 못했다.",
+        "checked": "2026-10-21"
+      },
+      "note_ko": "공식 배포처 확인 전까지 팩에 지정하지 않는다. 대체: pretendard(SemiBold~Bold, 자간 좁게).",
+      "files": []
+    }
+  }
+}

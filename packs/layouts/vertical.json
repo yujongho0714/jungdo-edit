@@ -1,0 +1,33 @@
+{
+  "schema": "odssi-layout/1",
+  "id": "vertical",
+  "name_ko": "세로",
+  "desc_ko": "9:16 화면을 영상으로 꽉 채운다. 얼굴 나오는 영상·브이로그·일상 기록 대부분.",
+  "layout": {
+    "type": "full"
+  },
+  "subtitles": {
+    "positions": {
+      "speech": {
+        "x": 0.5,
+        "y": 0.68
+      },
+      "hook_title": {
+        "x": 0.5,
+        "y": 0.2
+      },
+      "point": {
+        "x": 0.5,
+        "y": 0.45
+      },
+      "note": {
+        "x": 0.62,
+        "y": 0.38
+      }
+    },
+    "scale_mul": {},
+    "single_line": [],
+    "fixed_title": false
+  },
+  "note_ko": "릴스 화면 UI(위 220px·아래 380px·오른쪽 아이콘 줄)를 피해서 말자막은 아래 68%, 훅 제목은 위 20%. 얼굴을 가리면 자막 위치만 옮긴다."
+}

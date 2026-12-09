@@ -1,0 +1,27 @@
+name: 시험 편집
+on:
+  workflow_dispatch:
+  push:
+    paths: [".github/workflows/test-render.yml", "test/**"]
+jobs:
+  render:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 20, cache: npm, cache-dependency-path: remotion/package-lock.json }
+      - name: 한글 글꼴 · ffmpeg
+        run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg fonts-noto-cjk >/dev/null
+      - name: 편집 부품 설치
+        working-directory: remotion
+        run: npm ci && npm run sync -- --accept-conditional
+      - name: 시험 영상 만들기
+        run: |
+          mkdir -p remotion/public/proxy
+          ffmpeg -y -f lavfi -i "testsrc2=s=1080x1920:r=30:d=6" -f lavfi -i "sine=f=440:d=6" -c:v libx264 -pix_fmt yuv420p -c:a aac -shortest remotion/public/proxy/test.mp4
+      - name: 편집
+        working-directory: remotion
+        run: npx remotion render Edit out/test.mp4 --props=../test/project.json --concurrency=2
+      - uses: actions/upload-artifact@v4
+        with: { name: test-render, path: remotion/out/test.mp4 }

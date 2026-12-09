@@ -1,0 +1,166 @@
+{
+  "schema": "odssi-design/1",
+  "id": "minimal",
+  "name_ko": "미니멀",
+  "desc_ko": "꾸밈을 덜어 낸 산스·박스 자막, 담백한 색감, 깔끔한 컷. 정보·리뷰·브랜드 영상.",
+  "subtitles": {
+    "picks": {
+      "speech": [
+        "speech_15",
+        "speech_16",
+        "speech_09",
+        "speech_05",
+        "speech_03"
+      ],
+      "hook_title": [
+        "title_09",
+        "title_08",
+        "title_07",
+        "title_10",
+        "title_11"
+      ],
+      "fixed_title": [
+        "title_09",
+        "title_08",
+        "title_10",
+        "title_11"
+      ],
+      "point": [
+        "title_11",
+        "title_10",
+        "title_08",
+        "title_09",
+        "title_07"
+      ],
+      "note": []
+    },
+    "scale": {
+      "speech": 1.38,
+      "hook_title": 1.0,
+      "point": 0.7
+    },
+    "motions": {
+      "prefer": [
+        "wipe",
+        "slide_up",
+        "soft_pop",
+        "fade",
+        "typewriter"
+      ],
+      "avoid": [
+        "jelly",
+        "shake",
+        "glitch",
+        "scatter",
+        "char_wave",
+        "swing",
+        "stamp"
+      ],
+      "note_ko": "짧고 단정하게. 튀는 모션 대신 밀어 나오기·와이프."
+    },
+    "fixed_title_note_ko": "정보성 위 띠 고정 제목. 흰 글자만 있는 산스 흰 글자(title_07)는 밝은 띠에서 안 읽혀서 뺀다."
+  },
+  "look": {
+    "filter": "contrast(1.05) saturate(0.96)",
+    "grain": 0,
+    "halation": 0,
+    "lift": null,
+    "note_ko": "자연스러운 색, 대비만 아주 살짝."
+  },
+  "talk": {
+    "cut": {
+      "silence_db": -38,
+      "min_silence_s": 0.22,
+      "keep_pad_s": 0.06,
+      "remove_retakes": true,
+      "remove_fillers": true,
+      "jump_cut": true
+    },
+    "broll": {
+      "cover_ratio": [
+        0.4,
+        0.6
+      ]
+    },
+    "transition": {
+      "main": "cut",
+      "broll_in": "cut",
+      "broll_out": "cut",
+      "frames": 0
+    },
+    "zoom": {
+      "type": "none"
+    }
+  },
+  "music": {
+    "clip_s": [
+      1.0,
+      2.0
+    ],
+    "transition": {
+      "main": "cut",
+      "frames": 0
+    },
+    "zoom": {
+      "type": "none"
+    },
+    "sfx_per_cut": null
+  },
+  "sfx": {
+    "max_per_10s": 2,
+    "tone_ko": "딸깍·휙 같은 담백한 UI 소리만, 작게."
+  },
+  "band": {
+    "type": "pattern",
+    "by_color": {
+      "mono": [
+        "thinline_mono.png",
+        "pinstripe_mono.png",
+        "tinydots_mono.jpg"
+      ],
+      "coral": [
+        "thinline_coral.png",
+        "pinstripe_coral.png",
+        "tinydots_coral.jpg"
+      ],
+      "lavender": [
+        "thinline_lavender.png",
+        "pinstripe_lavender.png",
+        "tinydots_lavender.jpg"
+      ],
+      "pink": [
+        "thinline_pink.png",
+        "pinstripe_pink.png",
+        "tinydots_pink.jpg"
+      ],
+      "lime": [
+        "thinline_lime.png",
+        "pinstripe_lime.png",
+        "tinydots_lime.jpg"
+      ],
+      "mint": [
+        "thinline_mint.png",
+        "pinstripe_mint.png",
+        "tinydots_mint.jpg"
+      ],
+      "skyblue": [
+        "thinline_skyblue.png",
+        "pinstripe_skyblue.png",
+        "tinydots_skyblue.jpg"
+      ],
+      "yellow": [
+        "thinline_yellow.png",
+        "pinstripe_yellow.png",
+        "tinydots_yellow.jpg"
+      ]
+    },
+    "fallback_color": "#FFFFFF",
+    "note_ko": "정보성 띠: 고른 서브 컬러(없으면 메인)와 같은 색의 은은한 무늬(11/04 오디씨: 단색 대신). 기본 가는 세로 선, 그다음 핀스트라이프·작은 도트. 직접 지정한 색이면 모노톤 무늬. 11/04 오디씨: 선이 눈에 띄어서 무늬를 45%로 연하게(pattern_opacity), 바탕은 흰색.",
+    "pattern_opacity": 0.45
+  },
+  "bgm": {
+    "mood_ko": "미니멀 로파이·잔잔한 일렉트로닉, 말소리 아래로 낮게",
+    "baseDb": -9,
+    "duckDb": -14
+  }
+}

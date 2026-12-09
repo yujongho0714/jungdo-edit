@@ -1,0 +1,226 @@
+{
+  "_설명": "자막 모션 고르기 규칙(키트 사용자의 클로드가 편집할 때 따른다). 모션 이름은 remotion/src/odssi/motions.ts. 자막마다 기본 모션은 subtitles.json에 있고, 이 표는 상황에 따라 바꿀 때 쓴다. 문구마다 project.json subtitles[]의 motionIn·motionOut으로 넣는다. 2026-10-21 오디씨 결정: 말자막은 모션 없음.",
+  "speech": {
+    "motion_in": "none",
+    "motion_out": "cut",
+    "sfx": null,
+    "rule_ko": "말자막은 모션·효과음 없이 바로 나타나고 바로 사라진다. 사용자가 따로 요청할 때만 넣는다(그때 추천: 박스형은 box_then_text, 단어 강조형은 word_pop, 차분하게는 slide_up)."
+  },
+  "situations": [
+    {
+      "id": "opening_hook",
+      "when_ko": "영상 첫 1~2초 훅 제목",
+      "use": "hook_title",
+      "motion_in": "bounce_pop",
+      "motion_out": "fade_out",
+      "sfx": "pop_soft",
+      "alt": [
+        "slide_in",
+        "jelly"
+      ]
+    },
+    {
+      "id": "section_start",
+      "when_ko": "순서·코너 시작(Let's start, 1단계, 다음은)",
+      "use": "point",
+      "motion_in": "slide_in",
+      "motion_out": "slide_down",
+      "sfx": "whoosh_short",
+      "alt": [
+        "wipe"
+      ]
+    },
+    {
+      "id": "reveal",
+      "when_ko": "결과·완성품 공개(짜잔!, 완성!, 비포/애프터)",
+      "use": "point",
+      "motion_in": "stamp",
+      "motion_out": "pop_out",
+      "sfx": "pop_soft",
+      "alt": [
+        "flash"
+      ]
+    },
+    {
+      "id": "punchline",
+      "when_ko": "웃긴 포인트·반전·킬링 한마디",
+      "use": "point",
+      "motion_in": "jelly",
+      "motion_out": "pop_out",
+      "sfx": "pop_cute",
+      "alt": [
+        "shake"
+      ]
+    },
+    {
+      "id": "surprise",
+      "when_ko": "놀람·충격 리액션(헐, 대박, 미쳤다)",
+      "use": "note",
+      "motion_in": "shake",
+      "motion_out": "fade_out",
+      "sfx": "pop_cute",
+      "alt": [
+        "stamp"
+      ]
+    },
+    {
+      "id": "shout",
+      "when_ko": "외침·강한 감탄(뾰족 외침 말풍선)",
+      "use": "note",
+      "motion_in": "stamp",
+      "motion_out": "pop_out",
+      "sfx": "pop_soft",
+      "alt": [
+        "shake"
+      ]
+    },
+    {
+      "id": "reaction",
+      "when_ko": "가벼운 리액션·속마음 말풍선",
+      "use": "note",
+      "motion_in": "drop",
+      "motion_out": "fade_out",
+      "sfx": "pop_bubble",
+      "alt": [
+        "bounce_pop"
+      ]
+    },
+    {
+      "id": "thought",
+      "when_ko": "생각·혼잣말(생각 말풍선)",
+      "use": "note",
+      "motion_in": "slide_up",
+      "motion_out": "fade_out",
+      "sfx": "pop_bubble",
+      "alt": [
+        "fade"
+      ]
+    },
+    {
+      "id": "mood",
+      "when_ko": "감성 한마디·분위기(분위기 좋다.., 행복해)",
+      "use": "note",
+      "motion_in": "focus",
+      "motion_out": "fade_out",
+      "sfx": null,
+      "alt": [
+        "fade"
+      ]
+    },
+    {
+      "id": "cute_title",
+      "when_ko": "귀여운 제목·애칭(공주의 하루)",
+      "use": "hook_title",
+      "motion_in": "char_wave",
+      "motion_out": "fade_out",
+      "sfx": "pop_cute",
+      "alt": [
+        "jelly",
+        "swing"
+      ]
+    },
+    {
+      "id": "label",
+      "when_ko": "시간·장소 라벨, 짧은 메모(AM 09:12 · 성수동)",
+      "use": "point",
+      "motion_in": "typewriter",
+      "motion_out": "cut",
+      "sfx": "keyboard_tap",
+      "alt": [
+        "wipe"
+      ]
+    },
+    {
+      "id": "big_reveal_title",
+      "when_ko": "제목을 크게 한 번 세게 보여 줄 때(오늘의 TMI)",
+      "use": "hook_title",
+      "motion_in": "scatter",
+      "motion_out": "fade_out",
+      "sfx": "whoosh_soft",
+      "alt": [
+        "stamp"
+      ]
+    },
+    {
+      "id": "trendy_glitch",
+      "when_ko": "테크·트렌디한 분위기 포인트(영상당 1번까지)",
+      "use": "point",
+      "motion_in": "glitch",
+      "motion_out": "cut",
+      "sfx": "click_ui",
+      "alt": [
+        "flash"
+      ]
+    }
+  ],
+  "rules_ko": [
+    "포인트·말풍선 같은 튀는 모션은 영상당 3~4번까지. 같은 센 모션(stamp, shake, glitch)을 연달아 쓰지 않는다.",
+    "모션과 효과음은 짝으로 쓴다(situations의 sfx). 효과음 변형(_01, _02 …)은 돌려 쓴다.",
+    "말자막이 떠 있는 동안 포인트 자막이 나오면 그동안 말자막은 숨긴다.",
+    "팩의 avoid 목록 모션은 그 팩에서 쓰지 않는다(사용자가 요청하면 예외).",
+    "강조 표시(*단어*)는 사용자가 요청할 때만 쓴다(말자막 기본은 강조 없음)."
+  ],
+  "designs": {
+    "cute": {
+      "tone_ko": "파스텔 스티커 자막, 통통 튀는 모션, 귀여운 효과음. 빠른 컷.",
+      "prefer": [
+        "bounce_pop",
+        "stamp",
+        "jelly",
+        "drop",
+        "word_pop",
+        "char_wave",
+        "flash"
+      ],
+      "avoid": [
+        "focus",
+        "glitch"
+      ],
+      "note_ko": "말 없는 빠른 컷(0.5~1초) 영상에서는 모션을 6프레임 안쪽 위주로. 시간·장소 라벨은 typewriter."
+    },
+    "emotional": {
+      "tone_ko": "필름 느낌 색감, 빛 번지는 광선·손글씨 자막, 천천히 겹쳐 바뀌는 컷. 잔잔한 일상.",
+      "prefer": [
+        "fade",
+        "focus",
+        "slide_up",
+        "typewriter"
+      ],
+      "avoid": [
+        "stamp",
+        "shake",
+        "jelly",
+        "glitch",
+        "scatter",
+        "char_wave",
+        "bounce_pop"
+      ],
+      "note_ko": "튀는 모션·귀여운 효과음은 쓰지 않는다."
+    },
+    "minimal": {
+      "tone_ko": "꾸밈을 덜어 낸 박스·라인 자막, 담백한 색감, 깔끔한 컷. 정보·리뷰·브랜드 영상.",
+      "prefer": [
+        "wipe",
+        "slide_up",
+        "soft_pop",
+        "fade",
+        "typewriter"
+      ],
+      "avoid": [
+        "jelly",
+        "shake",
+        "glitch",
+        "scatter",
+        "char_wave",
+        "swing",
+        "stamp"
+      ],
+      "note_ko": "짧고 단정하게. 튀는 모션 대신 밀어 나오기·와이프."
+    }
+  },
+  "layouts": {
+    "info": {
+      "note_ko": "위 레터박스 제목은 영상 내내 고정이라 처음 한 번만 wipe 또는 fade로 나오고 퇴장은 cut."
+    }
+  }
+}

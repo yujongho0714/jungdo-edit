@@ -1,0 +1,27 @@
+{
+  "name": "odssi-style-kit-remotion",
+  "version": "0.1.0",
+  "private": true,
+  "description": "오디씨 스타일 팩 Remotion 부품: 자막(디자인 시스템 그대로 그리기·색 바꾸기)·효과음·BGM",
+  "license": "UNLICENSED",
+  "type": "module",
+  "scripts": {
+    "sync": "node scripts/sync-assets.mjs",
+    "dev": "remotion studio",
+    "lint": "tsc --noEmit",
+    "still": "remotion still"
+  },
+  "dependencies": {
+    "@remotion/cli": "4.0.535",
+    "@remotion/media-utils": "4.0.535",
+    "react": "19.2.3",
+    "react-dom": "19.2.3",
+    "remotion": "4.0.535"
+  },
+  "devDependencies": {
+    "@remotion/bundler": "^4.0.535",
+    "@remotion/renderer": "^4.0.535",
+    "@types/react": "19.2.7",
+    "typescript": "5.9.3"
+  }
+}
