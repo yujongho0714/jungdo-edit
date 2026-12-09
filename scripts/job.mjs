@@ -42,6 +42,19 @@ async function download(url, file, auth) {
   writeFileSync(file, Buffer.from(await r.arrayBuffer()));
 }
 
+// 영상함 영상을 꾸민 영상으로 바꿔 넣을 때: 원래 정보(내려받기 이름·아이 이름·종류)를 그대로 두고 decor=1 표시
+async function uploadKeep(path, buf, meta) {
+  const boundary = "jde" + Date.now();
+  const m = { name: path, contentType: "video/mp4", ...(meta.contentDisposition ? { contentDisposition: meta.contentDisposition } : {}), metadata: { ...(meta.metadata || {}), decor: "1" } };
+  const body = Buffer.concat([
+    Buffer.from(`--${boundary}\r\nContent-Type: application/json; charset=utf-8\r\n\r\n${JSON.stringify(m)}\r\n--${boundary}\r\nContent-Type: video/mp4\r\n\r\n`),
+    buf, Buffer.from(`\r\n--${boundary}--\r\n`)]);
+  const r = await fetch(`https://firebasestorage.googleapis.com/v0/b/${job.bucket}/o?name=${enc(path)}`, {
+    method: "POST", headers: { Authorization: "Firebase " + job.token, "X-Goog-Upload-Protocol": "multipart", "Content-Type": "multipart/related; boundary=" + boundary }, body,
+  });
+  if (!r.ok) throw new Error(`바꿔 넣기 실패 ${r.status} ${await r.text()}`);
+}
+
 async function upload(path, buf, type) {
   if (!job.token || !job.bucket) { writeFileSync(join(ROOT, "out", path.replace(/\//g, "_")), buf); return; }
   const r = await fetch(`https://firebasestorage.googleapis.com/v0/b/${job.bucket}/o?uploadType=media&name=${enc(path)}`, {
@@ -60,6 +73,14 @@ const probe = (f) => {
 };
 
 async function main() {
+  // 영상함 영상 꾸미기(inplace): 이미 꾸민 영상이면 다시 안 함
+  let keepMeta = null;
+  if (job.inplace && job.clips?.[0]?.path) {
+    const r = await fetch(storageUrl(job.clips[0].path), { headers: { Authorization: "Firebase " + job.token } });
+    if (!r.ok) throw new Error("영상함 영상 정보를 못 읽었어요 " + r.status);
+    keepMeta = await r.json();
+    if (keepMeta.metadata?.decor === "1") { log("이미 꾸민 영상이에요 - 건너뜀"); return; }
+  }
   mkdirSync(join(PUB, "proxy"), { recursive: true });
   mkdirSync(join(PUB, "bgm"), { recursive: true });
   mkdirSync(join(ROOT, "out"), { recursive: true });
@@ -87,17 +108,22 @@ async function main() {
     const pieces = [];
     for (const [a, z] of cuts) { if (a > cur + 100) pieces.push([cur, Math.min(a, e)]); cur = Math.max(cur, z); }
     if (e > cur + 100) pieces.push([cur, e]);
-    pieces.forEach(([a, z], k) => clips.push({ src: px, from: a / 1000, to: z / 1000, muted: job.sound !== "orig", ...(k > 0 ? { transitionIn: "cut" } : {}) }));
+    const trimmed = (c.s || 0) > 0 || (c.e > 0 && c.e < dur - 50) || cuts.length > 0;
+    if (job.kind === "shorts" && !trimmed) pieces.splice(0, pieces.length, [Math.min(1000, dur / 3), Math.min(dur, Math.min(1000, dur / 3) + 4000)]);
+    pieces.forEach(([a, z], k) => clips.push({ src: px, from: a / 1000, to: z / 1000, muted: job.sound !== "orig", trimmed: true, ...(k > 0 ? { transitionIn: "cut" } : {}) }));
   }
   if (!clips.length) throw new Error("영상이 없어요");
   const total = clips.reduce((t, c) => t + (c.to - c.from), 0);
 
+  // 홍보 쇼츠: 구간을 안 정한 영상은 1초부터 4초만
+  if (job.kind === "shorts") for (const c of clips) if (c.to - c.from > 6 && !c.trimmed) c.to = Math.min(c.to, c.from + 4);
+  const total2 = clips.reduce((t, c) => t + (c.to - c.from), 0);
   // 자막: 첫 장면 큰 제목 + (선택) 포인트
   const design = job.design || "cute";
   const picks = JSON.parse(readFileSync(join(ROOT, "packs", "designs", design, "design.json"), "utf8")).subtitles.picks;
   const subtitles = [];
-  if (job.title) subtitles.push({ start: 0.15, end: Math.min(3.2, total - 0.2), text: job.title, style: picks.hook_title[0], use: "hook_title" });
-  if (job.point && total > 5) subtitles.push({ start: Math.min(total - 2.5, 3.6), end: Math.min(total - 0.3, 5.8), text: job.point, style: picks.point[0], use: "point" });
+  if (job.title) subtitles.push({ start: 0.15, end: Math.min(3.2, total2 - 0.2), text: job.title, style: picks.hook_title[0], use: "hook_title" });
+  if (job.point && total2 > 5) subtitles.push({ start: Math.min(total2 - 2.5, 3.6), end: Math.min(total2 - 0.3, 5.8), text: job.point, style: picks.point[0], use: "point" });
 
   // 배경음악 (원래 소리 끈 영상만)
   let bgm = null;
@@ -122,12 +148,14 @@ async function main() {
   if (r.status !== 0) throw new Error("편집 실패");
   const buf = readFileSync(join(ROOT, "out", "result.mp4"));
   log("결과", (buf.length / 1e6).toFixed(1) + "MB");
+  if (keepMeta) { await uploadKeep(job.out, buf, keepMeta); return; }
   await upload(job.out || "edits/test.mp4", buf, "video/mp4");
   await upload((job.out || "edits/test.mp4") + ".json", Buffer.from(JSON.stringify({ ok: true, sec: Math.round((Date.now() - t0) / 1000), mb: +(buf.length / 1e6).toFixed(1) })), "application/json");
 }
 
 main().catch(async (e) => {
   console.error("[편집 실패]", e.message);
+  if (job.inplace) process.exit(1);
   try { await upload((job.out || "edits/test.mp4") + ".json", Buffer.from(JSON.stringify({ ok: false, msg: e.message })), "application/json"); } catch {}
   process.exit(1);
 });
