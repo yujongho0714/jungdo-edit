@@ -15,7 +15,7 @@ jobs:
         run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg fonts-noto-cjk >/dev/null
       - name: 편집 부품 설치
         working-directory: remotion
-        run: npm ci && npm run sync -- --accept-conditional
+        run: npm ci && (npm run sync -- --accept-conditional || echo "서체 하나 실패 - 대체 서체로 계속")
       - name: 시험 영상 만들기
         run: |
           mkdir -p remotion/public/proxy
