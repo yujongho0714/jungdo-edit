@@ -7,7 +7,6 @@ on:
       label: { description: "목록에 보일 이름", required: false }
 permissions:
   contents: write
-concurrency: { group: edit-${{ github.run_id }} }
 jobs:
   edit:
     runs-on: ubuntu-latest
