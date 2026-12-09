@@ -3,6 +3,8 @@ on:
   workflow_dispatch:
   push:
     paths: [".github/workflows/test-render.yml", "test/**"]
+permissions:
+  contents: write
 jobs:
   render:
     runs-on: ubuntu-latest
@@ -23,5 +25,10 @@ jobs:
       - name: 편집
         working-directory: remotion
         run: npx remotion render Edit out/test.mp4 --props=../test/project.json --concurrency=2
-      - uses: actions/upload-artifact@v4
-        with: { name: test-render, path: remotion/out/test.mp4 }
+      - name: 결과를 results 가지에 저장 (확인용)
+        run: |
+          ffmpeg -v error -i remotion/out/test.mp4 -vf "fps=2,scale=270:-1,tile=6x2" -frames:v 1 remotion/out/sheet.jpg
+          mkdir -p /tmp/res && cp remotion/out/test.mp4 remotion/out/sheet.jpg /tmp/res/
+          git config user.name bot && git config user.email bot@users.noreply.github.com
+          git checkout --orphan results && git rm -rq --cached . && git clean -fdqx -e remotion/node_modules
+          cp /tmp/res/* . && git add test.mp4 sheet.jpg && git commit -qm "시험 결과" && git push -f origin results
