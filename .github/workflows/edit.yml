@@ -1,0 +1,41 @@
+name: 편집
+run-name: ${{ inputs.label || '편집' }}
+on:
+  workflow_dispatch:
+    inputs:
+      job: { description: "무비앱이 보낸 편집 요청(JSON)", required: true }
+      label: { description: "목록에 보일 이름", required: false }
+permissions:
+  contents: write
+concurrency: { group: edit-${{ github.run_id }} }
+jobs:
+  edit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - name: 요청 확인
+        run: |
+          T=$(echo '${{ inputs.job }}' | python3 -c 'import json,sys;print(json.load(sys.stdin).get("token",""))')
+          [ -n "$T" ] && echo "::add-mask::$T" || true
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 20, cache: npm, cache-dependency-path: remotion/package-lock.json }
+      - name: 서체 묶음 (재사용)
+        uses: actions/cache@v4
+        with: { path: remotion/public/fonts, key: fonts-v1 }
+      - name: ffmpeg · 한글 글꼴
+        run: sudo apt-get update -qq && sudo apt-get install -y -qq --no-install-recommends ffmpeg fonts-noto-cjk >/dev/null
+      - name: 편집 부품 설치
+        working-directory: remotion
+        run: npm ci --no-audit --no-fund && (npm run sync -- --accept-conditional || echo "서체 하나 실패 - 대체 서체로 계속")
+      - name: 편집
+        env: { JOB: "${{ inputs.job }}" }
+        run: node scripts/job.mjs
+      - name: 시험 요청이면 결과를 results 가지에 (확인용)
+        if: ${{ !contains(inputs.job, '"token"') }}
+        run: |
+          ffmpeg -v error -i out/result.mp4 -vf "fps=1,scale=240:-1,tile=8x2" -frames:v 1 out/sheet.jpg
+          mkdir -p /tmp/res && cp out/result.mp4 out/sheet.jpg out/project.json /tmp/res/
+          git config user.name bot && git config user.email bot@users.noreply.github.com
+          git fetch -q origin results && git checkout -q results && git rm -rq --ignore-unmatch . >/dev/null
+          cp /tmp/res/* . && git add result.mp4 sheet.jpg project.json && git commit -qm "시험 결과" && git push -q origin results
